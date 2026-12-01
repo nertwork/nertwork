@@ -56,7 +56,7 @@
 
 ```bash
 # Linux Desktop & CLI Client (Arch Linux / Omarchy — AUR):
-yay -S bluepill
+yay -S bluepill-bin   # prebuilt binary (or: yay -S bluepill)
 
 # macOS Headless Relay Daemon + Web UI (Apple Silicon & Intel — Homebrew):
 brew tap nertwork/tap && brew install nertwork/tap/bluepill
@@ -84,7 +84,7 @@ brew tap nertwork/tap && brew install nertwork/tap/bluepill
 
 ## Upstream Open Source Contributions (Auto-Updated)
 
-> *Automatically synchronized via GitHub Actions (`.github/workflows/update-profile.yml`) and `sync_github_profile.py`. Last verified: **2026-12-01 19:27 UTC***
+> *Automatically synchronized via GitHub Actions (`.github/workflows/update-profile.yml`) and `sync_github_profile.py`. Last verified: **2026-12-01 19:31 UTC***
 
 ### 1. Home Assistant Core Libraries, Smart Home & Clean Energy Integrations
 
@@ -203,15 +203,15 @@ brew tap nertwork/tap && brew install nertwork/tap/bluepill
 
 | Repository | Category / Plugin ID | Description |
 | :--- | :--- | :--- |
-| **[`nertwork/bluepill`](https://github.com/nertwork/bluepill)** | `Desktop / CLI / macOS Relay (AUR: bluepill | Brew: nertwork/tap/bluepill)` | Native C++20 & Qt6/QML desktop and CLI client for Apple iMessage, RCS, and SMS on Linux (`yay -S bluepill`) + headless zero-Electron macOS `chat.db` relay daemon & Web UI (`brew install nertwork/tap/bluepill`). |
-| **[`nertwork/nxtflow`](https://github.com/nertwork/nxtflow)** | `Kubernetes / Helm / CLI / MCP (oci://ghcr.io/nertwork/charts/nxtflow)` | Open-source multi-protocol NetFlow v5/v9, IPFIX, and sFlow v5 observability platform for Kubernetes (`standalone`, `integrated`, and `collector` Helm modes) with GoFlow2, Python DNS/Geo/NetBox enricher, Loki, Prometheus, Grafana Sankey dashboards, CLI, and FastMCP server. |
-| **[`nertwork/homebrew-tap`](https://github.com/nertwork/homebrew-tap)** | `macOS Homebrew Tap (nertwork/tap)` | Official macOS Homebrew Tap (`brew install nertwork/tap/bluepill`) providing universal bottles and LaunchAgent services for the BluePill headless macOS relay daemon and Web UI. |
-| **[`nertwork/omarchy-ai-agents`](https://github.com/nertwork/omarchy-ai-agents)** | `nertwork.agents` | Real-time status, rate-limit, and token usage bar panel for AI coding assistants (Claude Code, OpenAI Codex, GitHub Copilot, Grok, Antigravity) on Omarchy Linux / Quickshell. |
-| **[`nertwork/omarchy-network-info`](https://github.com/nertwork/omarchy-network-info)** | `nertwork.network-info` | Unified network intelligence, public/LAN IP telemetry, Wi-Fi RSSI, and live interface bandwidth monitor for Omarchy (`omarchy-shell`). |
-| **[`nertwork/omarchy-ip-info`](https://github.com/nertwork/omarchy-ip-info)** | `nertwork.ip-info` | Compact public/LAN IP address and geo-ASN status bar widget for Omarchy (`omarchy-shell`). |
-| **[`nertwork/omarchy-battery-health`](https://github.com/nertwork/omarchy-battery-health)** | `nertwork.power` | Battery health diagnostics, 80% charge threshold limiting, and real-time power draw analytics for Omarchy Linux laptops. |
-| **[`nertwork/omarchy-drawer`](https://github.com/nertwork/omarchy-drawer)** | `nertwork.drawer` | Foldable status bar drawer container for Omarchy widgets with smooth expand/collapse animations. |
-| **[`nertwork/proxmox-image`](https://github.com/nertwork/proxmox-image)** | `Infrastructure` | Automated Ubuntu & Rocky Linux Cloud-Init VM template builder for Proxmox VE clusters. |
+| **[`nertwork/bluepill`](https://github.com/nertwork/bluepill)** | `Desktop / CLI / macOS Relay (AUR: bluepill, bluepill-bin • Brew: nertwork/tap/bluepill)` | Native C++20 & Qt6/QML desktop and CLI client for Apple iMessage, RCS, and SMS across Linux (`yay -S bluepill-bin` / `bluepill`, `.deb`, `.rpm`) and Windows (`.exe`) + headless zero-Electron macOS `chat.db` relay daemon, Cloud Relay ([`bluepill.app`](https://bluepill.app)), and Web UI (`brew install nertwork/tap/bluepill`). |
+| **[`nertwork/nxtflow`](https://github.com/nertwork/nxtflow)** | `Kubernetes / Helm / CLI / MCP (v0.1.0 • oci://ghcr.io/nertwork/charts/nxtflow)` | Open-source multi-protocol NetFlow v5/v9, IPFIX, and sFlow v5 observability platform for Docker Compose and Kubernetes (`standalone`, `integrated`, and `collector-only` Helm modes) with GoFlow2, Python DNS/Geo/NetBox enricher, Loki, Prometheus, 18-panel Grafana Sankey dashboards, CLI, and read-only FastMCP server ([Docs](https://nertwork.github.io/nxtflow/)). |
+| **[`nertwork/homebrew-tap`](https://github.com/nertwork/homebrew-tap)** | `macOS Homebrew Tap (nertwork/tap)` | Official macOS Homebrew Tap (`brew install nertwork/tap/bluepill`) providing universal bottles and LaunchAgent services for the BluePill headless macOS relay daemon, Cloud Relay, and Web UI. |
+| **[`nertwork/omarchy-ai-agents`](https://github.com/nertwork/omarchy-ai-agents)** | `nertwork.agents (v2.3.0)` | Modular AI coding agent usage, cost, and rate-limit bar panel for Antigravity (AGY), Claude Code, OpenAI Codex, GitHub Copilot, Grok CLI, and Fireworks AI on Omarchy Linux / Quickshell with multi-profile aggregation. |
+| **[`nertwork/omarchy-network-info`](https://github.com/nertwork/omarchy-network-info)** | `nertwork.network-info (v1.0.2)` | Unified network intelligence, primary/public IP telemetry, live up/down speeds, mirrored throughput graph, gateway ping, DNS/VPN diagnostics, and per-app TCP bandwidth monitor for Omarchy (`omarchy-shell`). |
+| **[`nertwork/omarchy-ip-info`](https://github.com/nertwork/omarchy-ip-info)** | `nertwork.ip-info (v1.0.0)` | Compact primary private/public IP address, gateway ping, and one-click clipboard copy bar widget for Omarchy (`omarchy-shell`; see unified successor [`omarchy-network-info`](https://github.com/nertwork/omarchy-network-info)). |
+| **[`nertwork/omarchy-battery-health`](https://github.com/nertwork/omarchy-battery-health)** | `nertwork.power (v1.3.2)` | Battery health diagnostics, 80%/100% charge threshold limiting, power profile switching, and live Apple Silicon SMC & ThinkPad RAPL/hybrid NVIDIA dGPU wattage telemetry for Omarchy Linux laptops. |
+| **[`nertwork/omarchy-drawer`](https://github.com/nertwork/omarchy-drawer)** | `nertwork.drawer (v1.0.0)` | Foldable status bar drawer container for Omarchy widgets with smooth expand/collapse animations. |
+| **[`nertwork/proxmox-image`](https://github.com/nertwork/proxmox-image)** | `Infrastructure` | Automated Ubuntu & Rocky Linux Cloud-Init VM template builder (`image.sh`) for Proxmox VE clusters. |
 | **[`nertwork/change-acs-password`](https://github.com/nertwork/change-acs-password)** | `Network Automation` | Python automation toolkit and library for managing enterprise Cisco ACS appliances. |
 
 ### Additional Public Projects & Tooling (Auto-Discovered)

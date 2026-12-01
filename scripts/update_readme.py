@@ -248,49 +248,49 @@ TRACKED_CONTRIBUTIONS: list[dict[str, Any]] = [
 PUBLISHED_PROJECTS: list[dict[str, str]] = [
     {
         "repo": "nertwork/bluepill",
-        "plugin_id": "Desktop / CLI / macOS Relay (AUR: bluepill | Brew: nertwork/tap/bluepill)",
+        "plugin_id": "Desktop / CLI / macOS Relay (AUR: bluepill, bluepill-bin • Brew: nertwork/tap/bluepill)",
         "title": "BluePill — Native Linux/Wayland iMessage, SMS & RCS Client + macOS Relay",
-        "description": "Native C++20 & Qt6/QML desktop and CLI client for Apple iMessage, RCS, and SMS on Linux (`yay -S bluepill`) + headless zero-Electron macOS `chat.db` relay daemon & Web UI (`brew install nertwork/tap/bluepill`).",
+        "description": "Native C++20 & Qt6/QML desktop and CLI client for Apple iMessage, RCS, and SMS across Linux (`yay -S bluepill-bin` / `bluepill`, `.deb`, `.rpm`) and Windows (`.exe`) + headless zero-Electron macOS `chat.db` relay daemon, Cloud Relay ([`bluepill.app`](https://bluepill.app)), and Web UI (`brew install nertwork/tap/bluepill`).",
     },
     {
         "repo": "nertwork/nxtflow",
-        "plugin_id": "Kubernetes / Helm / CLI / MCP (oci://ghcr.io/nertwork/charts/nxtflow)",
+        "plugin_id": "Kubernetes / Helm / CLI / MCP (v0.1.0 • oci://ghcr.io/nertwork/charts/nxtflow)",
         "title": "Nxtflow — Multi-Protocol NetFlow v5/v9, IPFIX & sFlow v5 Observability Platform",
-        "description": "Open-source multi-protocol NetFlow v5/v9, IPFIX, and sFlow v5 observability platform for Kubernetes (`standalone`, `integrated`, and `collector` Helm modes) with GoFlow2, Python DNS/Geo/NetBox enricher, Loki, Prometheus, Grafana Sankey dashboards, CLI, and FastMCP server.",
+        "description": "Open-source multi-protocol NetFlow v5/v9, IPFIX, and sFlow v5 observability platform for Docker Compose and Kubernetes (`standalone`, `integrated`, and `collector-only` Helm modes) with GoFlow2, Python DNS/Geo/NetBox enricher, Loki, Prometheus, 18-panel Grafana Sankey dashboards, CLI, and read-only FastMCP server ([Docs](https://nertwork.github.io/nxtflow/)).",
     },
     {
         "repo": "nertwork/homebrew-tap",
         "plugin_id": "macOS Homebrew Tap (nertwork/tap)",
         "title": "Nertwork Homebrew Tap (`nertwork/tap`)",
-        "description": "Official macOS Homebrew Tap (`brew install nertwork/tap/bluepill`) providing universal bottles and LaunchAgent services for the BluePill headless macOS relay daemon and Web UI.",
+        "description": "Official macOS Homebrew Tap (`brew install nertwork/tap/bluepill`) providing universal bottles and LaunchAgent services for the BluePill headless macOS relay daemon, Cloud Relay, and Web UI.",
     },
     {
         "repo": "nertwork/omarchy-ai-agents",
-        "plugin_id": "nertwork.agents",
+        "plugin_id": "nertwork.agents (v2.3.0)",
         "title": "Omarchy AI Agents (`nertwork.agents`)",
-        "description": "Real-time status, rate-limit, and token usage bar panel for AI coding assistants (Claude Code, OpenAI Codex, GitHub Copilot, Grok, Antigravity) on Omarchy Linux / Quickshell.",
+        "description": "Modular AI coding agent usage, cost, and rate-limit bar panel for Antigravity (AGY), Claude Code, OpenAI Codex, GitHub Copilot, Grok CLI, and Fireworks AI on Omarchy Linux / Quickshell with multi-profile aggregation.",
     },
     {
         "repo": "nertwork/omarchy-network-info",
-        "plugin_id": "nertwork.network-info",
+        "plugin_id": "nertwork.network-info (v1.0.2)",
         "title": "Omarchy Network Intelligence (`nertwork.network-info`)",
-        "description": "Unified network intelligence, public/LAN IP telemetry, Wi-Fi RSSI, and live interface bandwidth monitor for Omarchy (`omarchy-shell`).",
+        "description": "Unified network intelligence, primary/public IP telemetry, live up/down speeds, mirrored throughput graph, gateway ping, DNS/VPN diagnostics, and per-app TCP bandwidth monitor for Omarchy (`omarchy-shell`).",
     },
     {
         "repo": "nertwork/omarchy-ip-info",
-        "plugin_id": "nertwork.ip-info",
+        "plugin_id": "nertwork.ip-info (v1.0.0)",
         "title": "Omarchy IP Telemetry Widget (`nertwork.ip-info`)",
-        "description": "Compact public/LAN IP address and geo-ASN status bar widget for Omarchy (`omarchy-shell`).",
+        "description": "Compact primary private/public IP address, gateway ping, and one-click clipboard copy bar widget for Omarchy (`omarchy-shell`; see unified successor [`omarchy-network-info`](https://github.com/nertwork/omarchy-network-info)).",
     },
     {
         "repo": "nertwork/omarchy-battery-health",
-        "plugin_id": "nertwork.power",
+        "plugin_id": "nertwork.power (v1.3.2)",
         "title": "Omarchy Battery Health & Power (`nertwork.power`)",
-        "description": "Battery health diagnostics, 80% charge threshold limiting, and real-time power draw analytics for Omarchy Linux laptops.",
+        "description": "Battery health diagnostics, 80%/100% charge threshold limiting, power profile switching, and live Apple Silicon SMC & ThinkPad RAPL/hybrid NVIDIA dGPU wattage telemetry for Omarchy Linux laptops.",
     },
     {
         "repo": "nertwork/omarchy-drawer",
-        "plugin_id": "nertwork.drawer",
+        "plugin_id": "nertwork.drawer (v1.0.0)",
         "title": "Omarchy Foldable Bar Drawer (`nertwork.drawer`)",
         "description": "Foldable status bar drawer container for Omarchy widgets with smooth expand/collapse animations.",
     },
@@ -298,7 +298,7 @@ PUBLISHED_PROJECTS: list[dict[str, str]] = [
         "repo": "nertwork/proxmox-image",
         "plugin_id": "Infrastructure",
         "title": "Proxmox Cloud-Init Image Builder (`proxmox-image`)",
-        "description": "Automated Ubuntu & Rocky Linux Cloud-Init VM template builder for Proxmox VE clusters.",
+        "description": "Automated Ubuntu & Rocky Linux Cloud-Init VM template builder (`image.sh`) for Proxmox VE clusters.",
     },
     {
         "repo": "nertwork/change-acs-password",
@@ -704,7 +704,7 @@ def render_readme(data: dict[str, Any]) -> str:
 
 ```bash
 # Linux Desktop & CLI Client (Arch Linux / Omarchy — AUR):
-yay -S bluepill
+yay -S bluepill-bin   # prebuilt binary (or: yay -S bluepill)
 
 # macOS Headless Relay Daemon + Web UI (Apple Silicon & Intel — Homebrew):
 brew tap nertwork/tap && brew install nertwork/tap/bluepill
