@@ -18,10 +18,10 @@
 [![Crunchbase](https://img.shields.io/badge/Crunchbase-James_Farr_Gomez-0288D1?style=for-the-badge&logo=crunchbase&logoColor=white)](https://www.crunchbase.com/person/james-farr-gomez)
 [![X / Twitter](https://img.shields.io/badge/X-@nertwork-111827?style=for-the-badge&logo=x&logoColor=white)](https://x.com/nertwork)
 
-[![Total Pull Requests](https://img.shields.io/badge/Pull_Requests_Authored-205-2ea043?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr+author%3Anertwork)
-[![Merged Pull Requests](https://img.shields.io/badge/Merged_PRs-180-8957e5?style=for-the-badge&logo=git)](https://github.com/pulls?q=is%3Apr+author%3Anertwork+is%3Amerged)
+[![Total Pull Requests](https://img.shields.io/badge/Pull_Requests_Authored-216-2ea043?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr+author%3Anertwork)
+[![Merged Pull Requests](https://img.shields.io/badge/Merged_PRs-191-8957e5?style=for-the-badge&logo=git)](https://github.com/pulls?q=is%3Apr+author%3Anertwork+is%3Amerged)
 [![Active Open PRs](https://img.shields.io/badge/Open_Upstream_PRs-8-1f6feb?style=for-the-badge&logo=githubactions)](https://github.com/pulls?q=is%3Apr+author%3Anertwork+is%3Aopen)
-[![Issues Reported](https://img.shields.io/badge/Upstream_Issues_Filed-92-d29922?style=for-the-badge&logo=github)](https://github.com/issues?q=is%3Aissue+author%3Anertwork)
+[![Issues Reported](https://img.shields.io/badge/Upstream_Issues_Filed-95-d29922?style=for-the-badge&logo=github)](https://github.com/issues?q=is%3Aissue+author%3Anertwork)
 
 ---
 
@@ -42,7 +42,7 @@
 [![Release v1.2.18](https://img.shields.io/badge/Release-v1.2.18-7aa2f7?style=for-the-badge&logo=github)](https://github.com/nertwork/bluepill/releases/tag/v1.2.18)
 [![AUR Package](https://img.shields.io/aur/version/bluepill?style=for-the-badge&logo=archlinux&logoColor=white&label=AUR%20%7C%20bluepill&color=1793d1)](https://aur.archlinux.org/packages/bluepill)
 [![Homebrew Tap](https://img.shields.io/badge/Homebrew-nertwork%2Ftap%2Fbluepill-FBB040?style=for-the-badge&logo=homebrew&logoColor=white)](https://github.com/nertwork/homebrew-tap)
-[![CI Status](https://img.shields.io/github/actions/workflow/status/nertwork/bluepill/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI%20%26%20150%20Tests)](https://github.com/nertwork/bluepill/actions/workflows/ci.yml)
+[![CI Status](https://img.shields.io/github/actions/workflow/status/nertwork/bluepill/ci.yml?branch=main&style=for-the-badge&logo=githubactions&logoColor=white&label=CI%20%26%20152%20Tests)](https://github.com/nertwork/bluepill/actions/workflows/ci.yml)
 [![CodeRabbit Pull Request Reviews](https://img.shields.io/coderabbit/prs/github/nertwork/bluepill?utm_source=oss&utm_medium=github&utm_campaign=nertwork%2Fbluepill&labelColor=171717&color=FF570A&link=https%3A%2F%2Fcoderabbit.ai&label=CodeRabbit+Reviews&style=for-the-badge)](https://coderabbit.ai)
 [![License: MIT](https://img.shields.io/badge/License-MIT-9ece6a?style=for-the-badge)](https://github.com/nertwork/bluepill/blob/main/LICENSE)
 [![Stack](https://img.shields.io/badge/C%2B%2B20_%E2%80%A2_Qt6%2FQML-Linux_%2F_Windows_%2F_macOS-bb9af7?style=for-the-badge&logo=qt&logoColor=white)](https://bluepill.app)
@@ -56,7 +56,7 @@
 
 ```bash
 # Linux Desktop & CLI Client (Arch Linux / Omarchy — AUR):
-yay -S bluepill-bin   # prebuilt binary (or: yay -S bluepill)
+yay -S bluepill
 
 # macOS Headless Relay Daemon + Web UI (Apple Silicon & Intel — Homebrew):
 brew tap nertwork/tap && brew install nertwork/tap/bluepill
@@ -84,7 +84,7 @@ brew tap nertwork/tap && brew install nertwork/tap/bluepill
 
 ## Upstream Open Source Contributions (Auto-Updated)
 
-> *Automatically synchronized via GitHub Actions (`.github/workflows/update-profile.yml`) and `sync_github_profile.py`. Last verified: **2026-12-02 00:09 UTC***
+> *Automatically synchronized via GitHub Actions (`.github/workflows/update-profile.yml`) and `sync_github_profile.py`. Last verified: **2026-12-02 05:50 UTC***
 
 ### 1. Home Assistant Core Libraries, Smart Home & Clean Energy Integrations
 
@@ -126,7 +126,7 @@ brew tap nertwork/tap && brew install nertwork/tap/bluepill
 
 | Status | Upstream Repository & Component | Pull Request & Issue | Technical Summary |
 | :--- | :--- | :--- | :--- |
-| ![Open](https://img.shields.io/badge/PR_%239-Open-2ea043?style=flat-square&logo=github) | **[HappyPathway/github-runner-image](https://github.com/HappyPathway/github-runner-image)**<br><sub>GitHub Actions Runner Image</sub> | [`#9`](https://github.com/HappyPathway/github-runner-image/pull/9) | Add Python `venv` and workflow automation updates for self-hosted GitHub Actions runner image builds. |
+| ![Merged](https://img.shields.io/badge/PR_%239-Merged-8957e5?style=flat-square&logo=github) | **[HappyPathway/github-runner-image](https://github.com/HappyPathway/github-runner-image)**<br><sub>GitHub Actions Runner Image</sub> | [`#9`](https://github.com/HappyPathway/github-runner-image/pull/9) | Add Python `venv` and workflow automation updates for self-hosted GitHub Actions runner image builds. |
 | ![Merged](https://img.shields.io/badge/PR_%23123-Merged-8957e5?style=flat-square&logo=github) | **[jarischaefer/docker-librenms](https://github.com/jarischaefer/docker-librenms)**<br><sub>Docker LibreNMS (`docker-librenms`)</sub> | [`#123`](https://github.com/jarischaefer/docker-librenms/pull/123) / [Issue `#119`](https://github.com/jarischaefer/docker-librenms/issues/119) | Release version bumps (`1.68` / `1.69`) and distributed poller memcached support. |
 | ![Merged](https://img.shields.io/badge/PR_%2356-Merged-8957e5?style=flat-square&logo=github) | **[mrlesmithjr/ansible-frr](https://github.com/mrlesmithjr/ansible-frr)**<br><sub>FRRouting Ansible Role (`ansible-frr`)</sub> | [`#56`](https://github.com/mrlesmithjr/ansible-frr/pull/56) / [Issue `#43`](https://github.com/mrlesmithjr/ansible-frr/issues/43) | Add BGP Listen Range support, OSPF distribute lists (`#28`), BGP neighbor timers (`#16`), Ubuntu 18/20 `iproute2` support (`#20`), and check-mode fixes (`#17`) across 9 merged PRs. |
 
@@ -136,6 +136,8 @@ brew tap nertwork/tap && brew install nertwork/tap/bluepill
 
 | Status | Upstream Repository | Pull Request | Title | Updated |
 | :--- | :--- | :--- | :--- | :--- |
+| ![Open](https://img.shields.io/badge/PR_%2315430-Open-2ea043?style=flat-square&logo=github) | **[hacs/default](https://github.com/hacs/default)** | [`#15430`](https://github.com/hacs/default/pull/15430) | Adds new integration [nertwork/ha-sce-tou] | `2026-12-02` |
+| ![Merged](https://img.shields.io/badge/PR_%238-Merged-8957e5?style=flat-square&logo=github) | **[HappyPathway/github-runner-image](https://github.com/HappyPathway/github-runner-image)** | [`#8`](https://github.com/HappyPathway/github-runner-image/pull/8) | add python venv | `2024-10-01` |
 | ![Merged](https://img.shields.io/badge/PR_%2355-Merged-8957e5?style=flat-square&logo=github) | **[mrlesmithjr/ansible-frr](https://github.com/mrlesmithjr/ansible-frr)** | [`#55`](https://github.com/mrlesmithjr/ansible-frr/pull/55) | Merge pull request #58 from mrlesmithjr/master | `2020-11-18` |
 | ![Merged](https://img.shields.io/badge/PR_%23122-Merged-8957e5?style=flat-square&logo=github) | **[jarischaefer/docker-librenms](https://github.com/jarischaefer/docker-librenms)** | [`#122`](https://github.com/jarischaefer/docker-librenms/pull/122) | version 1.68 | `2020-10-05` |
 | ![Merged](https://img.shields.io/badge/PR_%2344-Merged-8957e5?style=flat-square&logo=github) | **[mrlesmithjr/ansible-frr](https://github.com/mrlesmithjr/ansible-frr)** | [`#44`](https://github.com/mrlesmithjr/ansible-frr/pull/44) | Make debug option for verbose loggin | `2020-09-25` |
@@ -203,15 +205,16 @@ brew tap nertwork/tap && brew install nertwork/tap/bluepill
 
 | Repository | Category / Plugin ID | Description |
 | :--- | :--- | :--- |
-| **[`nertwork/bluepill`](https://github.com/nertwork/bluepill)** | `Desktop / CLI / macOS Relay (AUR: bluepill, bluepill-bin • Brew: nertwork/tap/bluepill)` | Native C++20 & Qt6/QML desktop and CLI client for Apple iMessage, RCS, and SMS across Linux (`yay -S bluepill-bin` / `bluepill`, `.deb`, `.rpm`) and Windows (`.exe`) + headless zero-Electron macOS `chat.db` relay daemon, Cloud Relay ([`bluepill.app`](https://bluepill.app)), and Web UI (`brew install nertwork/tap/bluepill`). |
-| **[`nertwork/nxtflow`](https://github.com/nertwork/nxtflow)** | `Kubernetes / Helm / CLI / MCP (v0.1.0 • oci://ghcr.io/nertwork/charts/nxtflow)` | Open-source multi-protocol NetFlow v5/v9, IPFIX, and sFlow v5 observability platform for Docker Compose and Kubernetes (`standalone`, `integrated`, and `collector-only` Helm modes) with GoFlow2, Python DNS/Geo/NetBox enricher, Loki, Prometheus, 18-panel Grafana Sankey dashboards, CLI, and read-only FastMCP server ([Docs](https://nertwork.github.io/nxtflow/)). |
-| **[`nertwork/homebrew-tap`](https://github.com/nertwork/homebrew-tap)** | `macOS Homebrew Tap (nertwork/tap)` | Official macOS Homebrew Tap (`brew install nertwork/tap/bluepill`) providing universal bottles and LaunchAgent services for the BluePill headless macOS relay daemon, Cloud Relay, and Web UI. |
-| **[`nertwork/omarchy-ai-agents`](https://github.com/nertwork/omarchy-ai-agents)** | `nertwork.agents (v2.3.0)` | Modular AI coding agent usage, cost, and rate-limit bar panel for Antigravity (AGY), Claude Code, OpenAI Codex, GitHub Copilot, Grok CLI, and Fireworks AI on Omarchy Linux / Quickshell with multi-profile aggregation. |
-| **[`nertwork/omarchy-network-info`](https://github.com/nertwork/omarchy-network-info)** | `nertwork.network-info (v1.0.2)` | Unified network intelligence, primary/public IP telemetry, live up/down speeds, mirrored throughput graph, gateway ping, DNS/VPN diagnostics, and per-app TCP bandwidth monitor for Omarchy (`omarchy-shell`). |
-| **[`nertwork/omarchy-ip-info`](https://github.com/nertwork/omarchy-ip-info)** | `nertwork.ip-info (v1.0.0)` | Compact primary private/public IP address, gateway ping, and one-click clipboard copy bar widget for Omarchy (`omarchy-shell`; see unified successor [`omarchy-network-info`](https://github.com/nertwork/omarchy-network-info)). |
-| **[`nertwork/omarchy-battery-health`](https://github.com/nertwork/omarchy-battery-health)** | `nertwork.power (v1.3.2)` | Battery health diagnostics, 80%/100% charge threshold limiting, power profile switching, and live Apple Silicon SMC & ThinkPad RAPL/hybrid NVIDIA dGPU wattage telemetry for Omarchy Linux laptops. |
-| **[`nertwork/omarchy-drawer`](https://github.com/nertwork/omarchy-drawer)** | `nertwork.drawer (v1.0.0)` | Foldable status bar drawer container for Omarchy widgets with smooth expand/collapse animations. |
-| **[`nertwork/proxmox-image`](https://github.com/nertwork/proxmox-image)** | `Infrastructure` | Automated Ubuntu & Rocky Linux Cloud-Init VM template builder (`image.sh`) for Proxmox VE clusters. |
+| **[`nertwork/bluepill`](https://github.com/nertwork/bluepill)** | `Desktop / CLI / macOS Relay (AUR: bluepill | Brew: nertwork/tap/bluepill)` | Native C++20 & Qt6/QML desktop and CLI client for Apple iMessage, RCS, and SMS on Linux (`yay -S bluepill`) + headless zero-Electron macOS `chat.db` relay daemon & Web UI (`brew install nertwork/tap/bluepill`). |
+| **[`nertwork/nxtflow`](https://github.com/nertwork/nxtflow)** | `Kubernetes / Helm / CLI / MCP (oci://ghcr.io/nertwork/charts/nxtflow)` | Open-source multi-protocol NetFlow v5/v9, IPFIX, and sFlow v5 observability platform for Kubernetes (`standalone`, `integrated`, and `collector` Helm modes) with GoFlow2, Python DNS/Geo/NetBox enricher, Loki, Prometheus, Grafana Sankey dashboards, CLI, and FastMCP server. |
+| **[`nertwork/homebrew-tap`](https://github.com/nertwork/homebrew-tap)** | `macOS Homebrew Tap (nertwork/tap)` | Official macOS Homebrew Tap (`brew install nertwork/tap/bluepill`) providing universal bottles and LaunchAgent services for the BluePill headless macOS relay daemon and Web UI. |
+| **[`nertwork/ha-sce-tou`](https://github.com/nertwork/ha-sce-tou)** | `Home Assistant HACS (Custom Integration)` | Home Assistant HACS custom integration providing 5-decimal bill-verified Southern California Edison (SCE) TOU rates (`TOU-D-5-8PM`, `TOU-D-4-9PM`, `TOU-D-PRIME`), Regions 5–16, NEM 2.0/3.0 export credits, SCE holiday awareness, live `sce.com` tariff drift detection, and billing-cycle projection. |
+| **[`nertwork/omarchy-ai-agents`](https://github.com/nertwork/omarchy-ai-agents)** | `nertwork.agents` | Real-time status, rate-limit, and token usage bar panel for AI coding assistants (Claude Code, OpenAI Codex, GitHub Copilot, Grok, Antigravity) on Omarchy Linux / Quickshell. |
+| **[`nertwork/omarchy-network-info`](https://github.com/nertwork/omarchy-network-info)** | `nertwork.network-info` | Unified network intelligence, public/LAN IP telemetry, Wi-Fi RSSI, and live interface bandwidth monitor for Omarchy (`omarchy-shell`). |
+| **[`nertwork/omarchy-ip-info`](https://github.com/nertwork/omarchy-ip-info)** | `nertwork.ip-info` | Compact public/LAN IP address and geo-ASN status bar widget for Omarchy (`omarchy-shell`). |
+| **[`nertwork/omarchy-battery-health`](https://github.com/nertwork/omarchy-battery-health)** | `nertwork.power` | Battery health diagnostics, 80% charge threshold limiting, and real-time power draw analytics for Omarchy Linux laptops. |
+| **[`nertwork/omarchy-drawer`](https://github.com/nertwork/omarchy-drawer)** | `nertwork.drawer` | Foldable status bar drawer container for Omarchy widgets with smooth expand/collapse animations. |
+| **[`nertwork/proxmox-image`](https://github.com/nertwork/proxmox-image)** | `Infrastructure` | Automated Ubuntu & Rocky Linux Cloud-Init VM template builder for Proxmox VE clusters. |
 | **[`nertwork/change-acs-password`](https://github.com/nertwork/change-acs-password)** | `Network Automation` | Python automation toolkit and library for managing enterprise Cisco ACS appliances. |
 
 ### Additional Public Projects & Tooling (Auto-Discovered)
