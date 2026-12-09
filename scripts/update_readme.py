@@ -62,7 +62,8 @@ TRACKED_CONTRIBUTIONS: list[dict[str, Any]] = [
         "pr": 351,
         "issue": None,
         "component": "Anker SOLIX Python API",
-        "summary": "Add Storm Guard (`disaster_backup`) and TOU usage mode schedule support (`modify_solix_use_time`) for Solarbank PPS `A1782` (`F3000`) & full 16-command MQTT hardware verification.",
+        "summary": "Add Storm Guard (`disaster_backup`) and TOU usage mode schedule support (`modify_solix_use_time`) for Solarbank PPS `A1782` (`F3000`) (incorporated upstream in `3.9.2`).",
+        "manual_merge_note": "Incorporated Upstream",
     },
     {
         "category": "smarthome",
@@ -176,7 +177,7 @@ TRACKED_CONTRIBUTIONS: list[dict[str, Any]] = [
         "pr": 16008,
         "issue": 16006,
         "component": "Omarchy Linux (`omarchy`)",
-        "summary": "Handle early enterprise Wi-Fi script failures in the Quickshell network panel so failed `nmcli` connection creation clears `actionKind`.",
+        "summary": "Close the Quickshell network credential prompt on non-reprompting Wi-Fi connect failures (`failNetworkAction` and `wifiActionFailDelay`).",
     },
     {
         "category": "omarchy",
