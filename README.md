@@ -18,9 +18,9 @@
 [![Crunchbase](https://img.shields.io/badge/Crunchbase-James_Farr_Gomez-0288D1?style=for-the-badge&logo=crunchbase&logoColor=white)](https://www.crunchbase.com/person/james-farr-gomez)
 [![X / Twitter](https://img.shields.io/badge/X-@nertwork-111827?style=for-the-badge&logo=x&logoColor=white)](https://x.com/nertwork)
 
-[![Total Pull Requests](https://img.shields.io/badge/Pull_Requests_Authored-225-2ea043?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr+author%3Anertwork)
-[![Merged Pull Requests](https://img.shields.io/badge/Merged_PRs-200-8957e5?style=for-the-badge&logo=git)](https://github.com/pulls?q=is%3Apr+author%3Anertwork+is%3Amerged)
-[![Active Open PRs](https://img.shields.io/badge/Open_Upstream_PRs-8-1f6feb?style=for-the-badge&logo=githubactions)](https://github.com/pulls?q=is%3Apr+author%3Anertwork+is%3Aopen)
+[![Total Pull Requests](https://img.shields.io/badge/Pull_Requests_Authored-230-2ea043?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr+author%3Anertwork)
+[![Merged Pull Requests](https://img.shields.io/badge/Merged_PRs-205-8957e5?style=for-the-badge&logo=git)](https://github.com/pulls?q=is%3Apr+author%3Anertwork+is%3Amerged)
+[![Active Open PRs](https://img.shields.io/badge/Open_Upstream_PRs-7-1f6feb?style=for-the-badge&logo=githubactions)](https://github.com/pulls?q=is%3Apr+author%3Anertwork+is%3Aopen)
 [![Issues Reported](https://img.shields.io/badge/Upstream_Issues_Filed-105-d29922?style=for-the-badge&logo=github)](https://github.com/issues?q=is%3Aissue+author%3Anertwork)
 
 ---
@@ -84,7 +84,7 @@ brew tap nertwork/tap && brew install nertwork/tap/bluepill
 
 ## Upstream Open Source Contributions (Auto-Updated)
 
-> *Automatically synchronized via GitHub Actions (`.github/workflows/update-profile.yml`) and `sync_github_profile.py`. Last verified: **2026-12-09 06:06 UTC***
+> *Automatically synchronized via GitHub Actions (`.github/workflows/update-profile.yml`) and `sync_github_profile.py`. Last verified: **2026-12-09 07:47 UTC***
 
 ### 1. Home Assistant Core Libraries, Smart Home & Clean Energy Integrations
 
@@ -92,7 +92,7 @@ brew tap nertwork/tap && brew install nertwork/tap/bluepill
 | :--- | :--- | :--- | :--- |
 | ![Merged](https://img.shields.io/badge/PR_%23778-Merged-8957e5?style=flat-square&logo=github) | **[home-assistant-libs/aiowebostv](https://github.com/home-assistant-libs/aiowebostv)**<br><sub>LG webOS TV (`aiowebostv`)</sub> | [`#778`](https://github.com/home-assistant-libs/aiowebostv/pull/778) | Retrieve exceptions from all initial `subscribe_tasks` on failure to prevent unretrieved task warnings on Python 3.14 (shipped in `aiowebostv==1.0.0` / HA Core `2026.11.0`). |
 | ![Merged](https://img.shields.io/badge/PR_%23350-Merged-8957e5?style=flat-square&logo=github) | **[thomluther/anker-solix-api](https://github.com/thomluther/anker-solix-api)**<br><sub>Anker SOLIX Python API</sub> | [`#350`](https://github.com/thomluther/anker-solix-api/pull/350) | Add Solarbank PPS (`F3000` / `A1782`) Home System MQTT telemetry (`0421` `a5`/`a6`/`d8`), realtime status requests, and PV channel mapping. |
-| ![Open](https://img.shields.io/badge/PR_%23351-Open-2ea043?style=flat-square&logo=github) | **[thomluther/anker-solix-api](https://github.com/thomluther/anker-solix-api)**<br><sub>Anker SOLIX Python API</sub> | [`#351`](https://github.com/thomluther/anker-solix-api/pull/351) | Add Storm Guard (`disaster_backup`) and TOU usage mode schedule support (`modify_solix_use_time`) for Solarbank PPS `A1782` (`F3000`) & full 16-command MQTT hardware verification. |
+| ![Closed](https://img.shields.io/badge/PR_%23351-Closed-6e7681?style=flat-square&logo=github) | **[thomluther/anker-solix-api](https://github.com/thomluther/anker-solix-api)**<br><sub>Anker SOLIX Python API</sub> | [`#351`](https://github.com/thomluther/anker-solix-api/pull/351) | Add Storm Guard (`disaster_backup`) and TOU usage mode schedule support (`modify_solix_use_time`) for Solarbank PPS `A1782` (`F3000`) & full 16-command MQTT hardware verification. |
 | ![Merged](https://img.shields.io/badge/PR_%23524-Merged-8957e5?style=flat-square&logo=github) | **[zabuldon/teslajsonpy](https://github.com/zabuldon/teslajsonpy)**<br><sub>Tesla JSON Python (`teslajsonpy`)</sub> | [`#524`](https://github.com/zabuldon/teslajsonpy/pull/524) | Add Tesla Powerwall Storm Watch (`storm_mode_enabled`) properties and controller commands (released in `teslajsonpy==3.14.0`). |
 | ![Merged](https://img.shields.io/badge/PR_%231247-Merged-8957e5?style=flat-square&logo=github) | **[alandtse/tesla](https://github.com/alandtse/tesla)**<br><sub>Tesla Custom Integration (`tesla_custom`)</sub> | [`#1247`](https://github.com/alandtse/tesla/pull/1247) | Add Tesla Powerwall Storm Watch switch entity (`StormWatchSwitch`). |
 | ![Merged](https://img.shields.io/badge/PR_%231256-Merged-8957e5?style=flat-square&logo=github) | **[alandtse/tesla](https://github.com/alandtse/tesla)**<br><sub>Tesla Custom Integration (`tesla_custom`)</sub> | [`#1256`](https://github.com/alandtse/tesla/pull/1256) / [Issue `#1255`](https://github.com/alandtse/tesla/issues/1255) | Guard `teslamate.py` against empty/float MQTT payloads (`cast_int`) and validate `TeslaCarShiftState` enum options during concurrent streaming (shipped in `v3.28.1`). |
@@ -126,7 +126,7 @@ brew tap nertwork/tap && brew install nertwork/tap/bluepill
 
 | Status | Upstream Repository & Component | Pull Request & Issue | Technical Summary |
 | :--- | :--- | :--- | :--- |
-| ![Open](https://img.shields.io/badge/PR_%239-Open-2ea043?style=flat-square&logo=github) | **[HappyPathway/github-runner-image](https://github.com/HappyPathway/github-runner-image)**<br><sub>GitHub Actions Runner Image</sub> | [`#9`](https://github.com/HappyPathway/github-runner-image/pull/9) | Add Python `venv` and workflow automation updates for self-hosted GitHub Actions runner image builds. |
+| ![Merged](https://img.shields.io/badge/PR_%239-Merged-8957e5?style=flat-square&logo=github) | **[HappyPathway/github-runner-image](https://github.com/HappyPathway/github-runner-image)**<br><sub>GitHub Actions Runner Image</sub> | [`#9`](https://github.com/HappyPathway/github-runner-image/pull/9) | Add Python `venv` and workflow automation updates for self-hosted GitHub Actions runner image builds. |
 | ![Merged](https://img.shields.io/badge/PR_%23123-Merged-8957e5?style=flat-square&logo=github) | **[jarischaefer/docker-librenms](https://github.com/jarischaefer/docker-librenms)**<br><sub>Docker LibreNMS (`docker-librenms`)</sub> | [`#123`](https://github.com/jarischaefer/docker-librenms/pull/123) / [Issue `#119`](https://github.com/jarischaefer/docker-librenms/issues/119) | Release version bumps (`1.68` / `1.69`) and distributed poller memcached support. |
 | ![Merged](https://img.shields.io/badge/PR_%2356-Merged-8957e5?style=flat-square&logo=github) | **[mrlesmithjr/ansible-frr](https://github.com/mrlesmithjr/ansible-frr)**<br><sub>FRRouting Ansible Role (`ansible-frr`)</sub> | [`#56`](https://github.com/mrlesmithjr/ansible-frr/pull/56) / [Issue `#43`](https://github.com/mrlesmithjr/ansible-frr/issues/43) | Add BGP Listen Range support, OSPF distribute lists (`#28`), BGP neighbor timers (`#16`), Ubuntu 18/20 `iproute2` support (`#20`), and check-mode fixes (`#17`) across 9 merged PRs. |
 
@@ -137,6 +137,7 @@ brew tap nertwork/tap && brew install nertwork/tap/bluepill
 | Status | Upstream Repository | Pull Request | Title | Updated |
 | :--- | :--- | :--- | :--- | :--- |
 | ![Open](https://img.shields.io/badge/PR_%2315430-Open-2ea043?style=flat-square&logo=github) | **[hacs/default](https://github.com/hacs/default)** | [`#15430`](https://github.com/hacs/default/pull/15430) | Adds new integration [nertwork/ha-sce-tou] | `2026-12-02` |
+| ![Merged](https://img.shields.io/badge/PR_%238-Merged-8957e5?style=flat-square&logo=github) | **[HappyPathway/github-runner-image](https://github.com/HappyPathway/github-runner-image)** | [`#8`](https://github.com/HappyPathway/github-runner-image/pull/8) | add python venv | `2024-10-01` |
 | ![Merged](https://img.shields.io/badge/PR_%2355-Merged-8957e5?style=flat-square&logo=github) | **[mrlesmithjr/ansible-frr](https://github.com/mrlesmithjr/ansible-frr)** | [`#55`](https://github.com/mrlesmithjr/ansible-frr/pull/55) | Merge pull request #58 from mrlesmithjr/master | `2020-11-18` |
 | ![Merged](https://img.shields.io/badge/PR_%23122-Merged-8957e5?style=flat-square&logo=github) | **[jarischaefer/docker-librenms](https://github.com/jarischaefer/docker-librenms)** | [`#122`](https://github.com/jarischaefer/docker-librenms/pull/122) | version 1.68 | `2020-10-05` |
 | ![Merged](https://img.shields.io/badge/PR_%2344-Merged-8957e5?style=flat-square&logo=github) | **[mrlesmithjr/ansible-frr](https://github.com/mrlesmithjr/ansible-frr)** | [`#44`](https://github.com/mrlesmithjr/ansible-frr/pull/44) | Make debug option for verbose loggin | `2020-09-25` |
