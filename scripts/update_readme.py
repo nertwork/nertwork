@@ -233,7 +233,15 @@ TRACKED_CONTRIBUTIONS: list[dict[str, Any]] = [
         "pr": 164,
         "issue": 163,
         "component": "Daikin Skyport (`daikinskyport`)",
-        "summary": "Scope `TARGET_TEMPERATURE` vs `TARGET_TEMPERATURE_RANGE` by active `hvac_mode` and implement `turn_on`/`turn_off` on `Thermostat` for Alexa Smart Home compatibility.",
+        "summary": "Scope `TARGET_TEMPERATURE` vs `TARGET_TEMPERATURE_RANGE` by active `hvac_mode` and implement `turn_on`/`turn_off` on `Thermostat` for Alexa Smart Home compatibility (shipped in `v1.2.0`).",
+    },
+    {
+        "category": "smarthome",
+        "repo": "hacs/default",
+        "pr": 15430,
+        "issue": None,
+        "component": "HACS Default Repository (`hacs/default`)",
+        "summary": "Register `nertwork/ha-sce-tou` (SCE Time-of-Use Rates & Solar Billing) in the official Home Assistant Community Store (HACS) default integration catalog.",
     },
     {
         "category": "smarthome",

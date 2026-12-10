@@ -18,8 +18,8 @@
 [![Crunchbase](https://img.shields.io/badge/Crunchbase-James_Farr_Gomez-0288D1?style=for-the-badge&logo=crunchbase&logoColor=white)](https://www.crunchbase.com/person/james-farr-gomez)
 [![X / Twitter](https://img.shields.io/badge/X-@nertwork-111827?style=for-the-badge&logo=x&logoColor=white)](https://x.com/nertwork)
 
-[![Total Pull Requests](https://img.shields.io/badge/Pull_Requests_Authored-225-2ea043?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr+author%3Anertwork)
-[![Merged Pull Requests](https://img.shields.io/badge/Merged_PRs-200-8957e5?style=for-the-badge&logo=git)](https://github.com/pulls?q=is%3Apr+author%3Anertwork+is%3Amerged)
+[![Total Pull Requests](https://img.shields.io/badge/Pull_Requests_Authored-230-2ea043?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr+author%3Anertwork)
+[![Merged Pull Requests](https://img.shields.io/badge/Merged_PRs-205-8957e5?style=for-the-badge&logo=git)](https://github.com/pulls?q=is%3Apr+author%3Anertwork+is%3Amerged)
 [![Active Open PRs](https://img.shields.io/badge/Open_Upstream_PRs-7-1f6feb?style=for-the-badge&logo=githubactions)](https://github.com/pulls?q=is%3Apr+author%3Anertwork+is%3Aopen)
 [![Issues Reported](https://img.shields.io/badge/Upstream_Issues_Filed-105-d29922?style=for-the-badge&logo=github)](https://github.com/issues?q=is%3Aissue+author%3Anertwork)
 
@@ -84,7 +84,7 @@ brew tap nertwork/tap && brew install nertwork/tap/bluepill
 
 ## Upstream Open Source Contributions (Auto-Updated)
 
-> *Automatically synchronized via GitHub Actions (`.github/workflows/update-profile.yml`) and `sync_github_profile.py`. Last verified: **2026-12-10 00:08 UTC***
+> *Automatically synchronized via GitHub Actions (`.github/workflows/update-profile.yml`) and `sync_github_profile.py`. Last verified: **2026-12-10 03:16 UTC***
 
 ### 1. Home Assistant Core Libraries, Smart Home & Clean Energy Integrations
 
@@ -105,7 +105,8 @@ brew tap nertwork/tap && brew install nertwork/tap/bluepill
 | ![Merged Manually](https://img.shields.io/badge/PR_%23641-Merged_Manually-8957e5?style=flat-square&logo=github) | **[thomluther/ha-anker-solix](https://github.com/thomluther/ha-anker-solix)**<br><sub>Anker SOLIX HA Integration (`ha-anker-solix`)</sub> | [`#641`](https://github.com/thomluther/ha-anker-solix/pull/641) | Use `SolixPpsBatteryStatus` enum for `SOLARBANK_PPS` `battery_status` sensor (manually merged upstream by maintainer). |
 | ![Incorporated Upstream](https://img.shields.io/badge/PR_%23643-Incorporated_Upstream-8957e5?style=flat-square&logo=github) | **[thomluther/ha-anker-solix](https://github.com/thomluther/ha-anker-solix)**<br><sub>Anker SOLIX HA Integration (`ha-anker-solix`)</sub> | [`#643`](https://github.com/thomluther/ha-anker-solix/pull/643) | Support Storm Guard and backup usage mode entities (`select.py`, `datetime.py`) for `A1782` (`F3000`, incorporated into upstream `SB_PPS` support). |
 | ![Merged](https://img.shields.io/badge/PR_%23709-Merged-8957e5?style=flat-square&logo=github) | **[FunkeyFlo/ps5-mqtt](https://github.com/FunkeyFlo/ps5-mqtt)**<br><sub>PlayStation 5 MQTT (`ps5-mqtt`)</sub> | [`#709`](https://github.com/FunkeyFlo/ps5-mqtt/pull/709) / [Issue `#708`](https://github.com/FunkeyFlo/ps5-mqtt/issues/708) | Debounce single transient UDP `playactor.check` failures during out-of-band console wake, clear `transitioning` in `UPDATE_HOME_ASSISTANT`, and deduplicate offline MQTT state updates (shipped in `v1.9.1`). |
-| ![Merged](https://img.shields.io/badge/PR_%23164-Merged-8957e5?style=flat-square&logo=github) | **[apetrycki/daikinskyport](https://github.com/apetrycki/daikinskyport)**<br><sub>Daikin Skyport (`daikinskyport`)</sub> | [`#164`](https://github.com/apetrycki/daikinskyport/pull/164) / [Issue `#163`](https://github.com/apetrycki/daikinskyport/issues/163) | Scope `TARGET_TEMPERATURE` vs `TARGET_TEMPERATURE_RANGE` by active `hvac_mode` and implement `turn_on`/`turn_off` on `Thermostat` for Alexa Smart Home compatibility. |
+| ![Merged](https://img.shields.io/badge/PR_%23164-Merged-8957e5?style=flat-square&logo=github) | **[apetrycki/daikinskyport](https://github.com/apetrycki/daikinskyport)**<br><sub>Daikin Skyport (`daikinskyport`)</sub> | [`#164`](https://github.com/apetrycki/daikinskyport/pull/164) / [Issue `#163`](https://github.com/apetrycki/daikinskyport/issues/163) | Scope `TARGET_TEMPERATURE` vs `TARGET_TEMPERATURE_RANGE` by active `hvac_mode` and implement `turn_on`/`turn_off` on `Thermostat` for Alexa Smart Home compatibility (shipped in `v1.2.0`). |
+| ![Open](https://img.shields.io/badge/PR_%2315430-Open-2ea043?style=flat-square&logo=github) | **[hacs/default](https://github.com/hacs/default)**<br><sub>HACS Default Repository (`hacs/default`)</sub> | [`#15430`](https://github.com/hacs/default/pull/15430) | Register `nertwork/ha-sce-tou` (SCE Time-of-Use Rates & Solar Billing) in the official Home Assistant Community Store (HACS) default integration catalog. |
 | ![Closed](https://img.shields.io/badge/PR_%23684-Closed-6e7681?style=flat-square&logo=github) | **[thomluther/ha-anker-solix](https://github.com/thomluther/ha-anker-solix)**<br><sub>Anker SOLIX HA Integration (`ha-anker-solix`)</sub> | [`#684`](https://github.com/thomluther/ha-anker-solix/pull/684) / [Issue `#683`](https://github.com/thomluther/ha-anker-solix/issues/683) | Guard MQTT `update_callback` against closed event loop during Home Assistant shutdown (closed; superseded by upstream `v3.9.2` fix). |
 
 ---
@@ -126,7 +127,7 @@ brew tap nertwork/tap && brew install nertwork/tap/bluepill
 
 | Status | Upstream Repository & Component | Pull Request & Issue | Technical Summary |
 | :--- | :--- | :--- | :--- |
-| ![Open](https://img.shields.io/badge/PR_%239-Open-2ea043?style=flat-square&logo=github) | **[HappyPathway/github-runner-image](https://github.com/HappyPathway/github-runner-image)**<br><sub>GitHub Actions Runner Image</sub> | [`#9`](https://github.com/HappyPathway/github-runner-image/pull/9) | Add Python `venv` and workflow automation updates for self-hosted GitHub Actions runner image builds. |
+| ![Merged](https://img.shields.io/badge/PR_%239-Merged-8957e5?style=flat-square&logo=github) | **[HappyPathway/github-runner-image](https://github.com/HappyPathway/github-runner-image)**<br><sub>GitHub Actions Runner Image</sub> | [`#9`](https://github.com/HappyPathway/github-runner-image/pull/9) | Add Python `venv` and workflow automation updates for self-hosted GitHub Actions runner image builds. |
 | ![Merged](https://img.shields.io/badge/PR_%23123-Merged-8957e5?style=flat-square&logo=github) | **[jarischaefer/docker-librenms](https://github.com/jarischaefer/docker-librenms)**<br><sub>Docker LibreNMS (`docker-librenms`)</sub> | [`#123`](https://github.com/jarischaefer/docker-librenms/pull/123) / [Issue `#119`](https://github.com/jarischaefer/docker-librenms/issues/119) | Release version bumps (`1.68` / `1.69`) and distributed poller memcached support. |
 | ![Merged](https://img.shields.io/badge/PR_%2356-Merged-8957e5?style=flat-square&logo=github) | **[mrlesmithjr/ansible-frr](https://github.com/mrlesmithjr/ansible-frr)**<br><sub>FRRouting Ansible Role (`ansible-frr`)</sub> | [`#56`](https://github.com/mrlesmithjr/ansible-frr/pull/56) / [Issue `#43`](https://github.com/mrlesmithjr/ansible-frr/issues/43) | Add BGP Listen Range support, OSPF distribute lists (`#28`), BGP neighbor timers (`#16`), Ubuntu 18/20 `iproute2` support (`#20`), and check-mode fixes (`#17`) across 9 merged PRs. |
 
@@ -136,7 +137,7 @@ brew tap nertwork/tap && brew install nertwork/tap/bluepill
 
 | Status | Upstream Repository | Pull Request | Title | Updated |
 | :--- | :--- | :--- | :--- | :--- |
-| ![Open](https://img.shields.io/badge/PR_%2315430-Open-2ea043?style=flat-square&logo=github) | **[hacs/default](https://github.com/hacs/default)** | [`#15430`](https://github.com/hacs/default/pull/15430) | Adds new integration [nertwork/ha-sce-tou] | `2026-12-02` |
+| ![Merged](https://img.shields.io/badge/PR_%238-Merged-8957e5?style=flat-square&logo=github) | **[HappyPathway/github-runner-image](https://github.com/HappyPathway/github-runner-image)** | [`#8`](https://github.com/HappyPathway/github-runner-image/pull/8) | add python venv | `2024-10-01` |
 | ![Merged](https://img.shields.io/badge/PR_%2355-Merged-8957e5?style=flat-square&logo=github) | **[mrlesmithjr/ansible-frr](https://github.com/mrlesmithjr/ansible-frr)** | [`#55`](https://github.com/mrlesmithjr/ansible-frr/pull/55) | Merge pull request #58 from mrlesmithjr/master | `2020-11-18` |
 | ![Merged](https://img.shields.io/badge/PR_%23122-Merged-8957e5?style=flat-square&logo=github) | **[jarischaefer/docker-librenms](https://github.com/jarischaefer/docker-librenms)** | [`#122`](https://github.com/jarischaefer/docker-librenms/pull/122) | version 1.68 | `2020-10-05` |
 | ![Merged](https://img.shields.io/badge/PR_%2344-Merged-8957e5?style=flat-square&logo=github) | **[mrlesmithjr/ansible-frr](https://github.com/mrlesmithjr/ansible-frr)** | [`#44`](https://github.com/mrlesmithjr/ansible-frr/pull/44) | Make debug option for verbose loggin | `2020-09-25` |
