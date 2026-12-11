@@ -305,9 +305,9 @@ PUBLISHED_PROJECTS: list[dict[str, str]] = [
     },
     {
         "repo": "nertwork/omarchy-drawer",
-        "plugin_id": "nertwork.drawer",
-        "title": "Omarchy Foldable Bar Drawer (`nertwork.drawer`)",
-        "description": "Foldable status bar drawer container for Omarchy widgets with smooth expand/collapse animations.",
+        "plugin_id": "nertwork.drawer (archived)",
+        "title": "Omarchy Foldable Bar Drawer (`nertwork.drawer`, archived)",
+        "description": "*(Archived — superseded by native Omarchy `bar.layout.tray` slide-out)* Foldable status bar drawer container for Omarchy widgets with smooth expand/collapse animations.",
     },
     {
         "repo": "nertwork/proxmox-image",
