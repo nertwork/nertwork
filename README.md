@@ -212,7 +212,7 @@ brew tap nertwork/tap && brew install nertwork/tap/bluepill
 | **[`nertwork/omarchy-network-info`](https://github.com/nertwork/omarchy-network-info)** | `nertwork.network-info` | Unified network intelligence, public/LAN IP telemetry, Wi-Fi RSSI, and live interface bandwidth monitor for Omarchy (`omarchy-shell`). |
 | **[`nertwork/omarchy-ip-info`](https://github.com/nertwork/omarchy-ip-info)** | `nertwork.ip-info` | Compact public/LAN IP address and geo-ASN status bar widget for Omarchy (`omarchy-shell`). |
 | **[`nertwork/omarchy-battery-health`](https://github.com/nertwork/omarchy-battery-health)** | `nertwork.power` | Battery health diagnostics, 80% charge threshold limiting, and real-time power draw analytics for Omarchy Linux laptops. |
-| **[`nertwork/omarchy-drawer`](https://github.com/nertwork/omarchy-drawer)** | `nertwork.drawer` | Foldable status bar drawer container for Omarchy widgets with smooth expand/collapse animations. |
+| **[`nertwork/omarchy-drawer`](https://github.com/nertwork/omarchy-drawer)** | `nertwork.drawer (archived)` | *(Archived — superseded by native Omarchy `bar.layout.tray` slide-out)* Foldable status bar drawer container for Omarchy widgets with smooth expand/collapse animations. |
 | **[`nertwork/proxmox-image`](https://github.com/nertwork/proxmox-image)** | `Infrastructure` | Automated Ubuntu & Rocky Linux Cloud-Init VM template builder for Proxmox VE clusters. |
 | **[`nertwork/change-acs-password`](https://github.com/nertwork/change-acs-password)** | `Network Automation` | Python automation toolkit and library for managing enterprise Cisco ACS appliances. |
 
