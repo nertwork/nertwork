@@ -84,7 +84,7 @@ brew tap nertwork/tap && brew install nertwork/tap/bluepill
 
 ## Upstream Open Source Contributions (Auto-Updated)
 
-> *Automatically synchronized via GitHub Actions (`.github/workflows/update-profile.yml`) and `sync_github_profile.py`. Last verified: **2026-12-17 18:03 UTC***
+> *Automatically synchronized via GitHub Actions (`.github/workflows/update-profile.yml`) and `sync_github_profile.py`. Last verified: **2026-12-18 00:07 UTC***
 
 ### 1. Home Assistant Core Libraries, Smart Home & Clean Energy Integrations
 
@@ -136,7 +136,7 @@ brew tap nertwork/tap && brew install nertwork/tap/bluepill
 
 | Status | Upstream Repository | Pull Request | Title | Updated |
 | :--- | :--- | :--- | :--- | :--- |
-| ![Open](https://img.shields.io/badge/PR_%2315430-Open-2ea043?style=flat-square&logo=github) | **[hacs/default](https://github.com/hacs/default)** | [`#15430`](https://github.com/hacs/default/pull/15430) | Adds new integration [nertwork/ha-sce-tou] | `2026-12-02` |
+| ![Open](https://img.shields.io/badge/PR_%2315430-Open-2ea043?style=flat-square&logo=github) | **[hacs/default](https://github.com/hacs/default)** | [`#15430`](https://github.com/hacs/default/pull/15430) | Adds new integration [nertwork/ha-sce-tou] | `2026-12-17` |
 | ![Merged](https://img.shields.io/badge/PR_%2355-Merged-8957e5?style=flat-square&logo=github) | **[mrlesmithjr/ansible-frr](https://github.com/mrlesmithjr/ansible-frr)** | [`#55`](https://github.com/mrlesmithjr/ansible-frr/pull/55) | Merge pull request #58 from mrlesmithjr/master | `2020-11-18` |
 | ![Merged](https://img.shields.io/badge/PR_%23122-Merged-8957e5?style=flat-square&logo=github) | **[jarischaefer/docker-librenms](https://github.com/jarischaefer/docker-librenms)** | [`#122`](https://github.com/jarischaefer/docker-librenms/pull/122) | version 1.68 | `2020-10-05` |
 | ![Merged](https://img.shields.io/badge/PR_%2344-Merged-8957e5?style=flat-square&logo=github) | **[mrlesmithjr/ansible-frr](https://github.com/mrlesmithjr/ansible-frr)** | [`#44`](https://github.com/mrlesmithjr/ansible-frr/pull/44) | Make debug option for verbose loggin | `2020-09-25` |
