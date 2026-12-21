@@ -18,8 +18,8 @@
 [![Crunchbase](https://img.shields.io/badge/Crunchbase-James_Farr_Gomez-0288D1?style=for-the-badge&logo=crunchbase&logoColor=white)](https://www.crunchbase.com/person/james-farr-gomez)
 [![X / Twitter](https://img.shields.io/badge/X-@nertwork-111827?style=for-the-badge&logo=x&logoColor=white)](https://x.com/nertwork)
 
-[![Total Pull Requests](https://img.shields.io/badge/Pull_Requests_Authored-232-2ea043?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr+author%3Anertwork)
-[![Merged Pull Requests](https://img.shields.io/badge/Merged_PRs-205-8957e5?style=for-the-badge&logo=git)](https://github.com/pulls?q=is%3Apr+author%3Anertwork+is%3Amerged)
+[![Total Pull Requests](https://img.shields.io/badge/Pull_Requests_Authored-227-2ea043?style=for-the-badge&logo=github)](https://github.com/pulls?q=is%3Apr+author%3Anertwork)
+[![Merged Pull Requests](https://img.shields.io/badge/Merged_PRs-200-8957e5?style=for-the-badge&logo=git)](https://github.com/pulls?q=is%3Apr+author%3Anertwork+is%3Amerged)
 [![Active Open PRs](https://img.shields.io/badge/Open_Upstream_PRs-9-1f6feb?style=for-the-badge&logo=githubactions)](https://github.com/pulls?q=is%3Apr+author%3Anertwork+is%3Aopen)
 [![Issues Reported](https://img.shields.io/badge/Upstream_Issues_Filed-105-d29922?style=for-the-badge&logo=github)](https://github.com/issues?q=is%3Aissue+author%3Anertwork)
 
@@ -84,7 +84,7 @@ brew tap nertwork/tap && brew install nertwork/tap/bluepill
 
 ## Upstream Open Source Contributions (Auto-Updated)
 
-> *Automatically synchronized via GitHub Actions (`.github/workflows/update-profile.yml`) and `sync_github_profile.py`. Last verified: **2026-12-21 23:31 UTC***
+> *Automatically synchronized via GitHub Actions (`.github/workflows/update-profile.yml`) and `sync_github_profile.py`. Last verified: **2026-12-21 23:32 UTC***
 
 ### 1. Home Assistant Core Libraries, Smart Home & Clean Energy Integrations
 
@@ -127,7 +127,7 @@ brew tap nertwork/tap && brew install nertwork/tap/bluepill
 
 | Status | Upstream Repository & Component | Pull Request & Issue | Technical Summary |
 | :--- | :--- | :--- | :--- |
-| ![Merged](https://img.shields.io/badge/PR_%239-Merged-8957e5?style=flat-square&logo=github) | **[HappyPathway/github-runner-image](https://github.com/HappyPathway/github-runner-image)**<br><sub>GitHub Actions Runner Image</sub> | [`#9`](https://github.com/HappyPathway/github-runner-image/pull/9) | Add Python `venv` and workflow automation updates for self-hosted GitHub Actions runner image builds. |
+| ![Open](https://img.shields.io/badge/PR_%239-Open-2ea043?style=flat-square&logo=github) | **[HappyPathway/github-runner-image](https://github.com/HappyPathway/github-runner-image)**<br><sub>GitHub Actions Runner Image</sub> | [`#9`](https://github.com/HappyPathway/github-runner-image/pull/9) | Add Python `venv` and workflow automation updates for self-hosted GitHub Actions runner image builds. |
 | ![Merged](https://img.shields.io/badge/PR_%23123-Merged-8957e5?style=flat-square&logo=github) | **[jarischaefer/docker-librenms](https://github.com/jarischaefer/docker-librenms)**<br><sub>Docker LibreNMS (`docker-librenms`)</sub> | [`#123`](https://github.com/jarischaefer/docker-librenms/pull/123) / [Issue `#119`](https://github.com/jarischaefer/docker-librenms/issues/119) | Release version bumps (`1.68` / `1.69`) and distributed poller memcached support. |
 | ![Merged](https://img.shields.io/badge/PR_%2356-Merged-8957e5?style=flat-square&logo=github) | **[mrlesmithjr/ansible-frr](https://github.com/mrlesmithjr/ansible-frr)**<br><sub>FRRouting Ansible Role (`ansible-frr`)</sub> | [`#56`](https://github.com/mrlesmithjr/ansible-frr/pull/56) / [Issue `#43`](https://github.com/mrlesmithjr/ansible-frr/issues/43) | Add BGP Listen Range support, OSPF distribute lists (`#28`), BGP neighbor timers (`#16`), Ubuntu 18/20 `iproute2` support (`#20`), and check-mode fixes (`#17`) across 9 merged PRs. |
 
@@ -139,7 +139,6 @@ brew tap nertwork/tap && brew install nertwork/tap/bluepill
 | :--- | :--- | :--- | :--- | :--- |
 | ![Open](https://img.shields.io/badge/PR_%2324-Open-2ea043?style=flat-square&logo=github) | **[meviusisback/omarchy-hw-monitor](https://github.com/meviusisback/omarchy-hw-monitor)** | [`#24`](https://github.com/meviusisback/omarchy-hw-monitor/pull/24) | feat(proc-top): add GPU top-process sorting (DRM fdinfo + active NVIDIA pmon) | `2026-12-21` |
 | ![Open](https://img.shields.io/badge/PR_%2385-Open-2ea043?style=flat-square&logo=github) | **[tmn73/omarchy-calendar](https://github.com/tmn73/omarchy-calendar)** | [`#85`](https://github.com/tmn73/omarchy-calendar/pull/85) | fix(sync): retry transient sync failures with short backoff | `2026-12-21` |
-| ![Merged](https://img.shields.io/badge/PR_%238-Merged-8957e5?style=flat-square&logo=github) | **[HappyPathway/github-runner-image](https://github.com/HappyPathway/github-runner-image)** | [`#8`](https://github.com/HappyPathway/github-runner-image/pull/8) | add python venv | `2024-10-01` |
 | ![Merged](https://img.shields.io/badge/PR_%2355-Merged-8957e5?style=flat-square&logo=github) | **[mrlesmithjr/ansible-frr](https://github.com/mrlesmithjr/ansible-frr)** | [`#55`](https://github.com/mrlesmithjr/ansible-frr/pull/55) | Merge pull request #58 from mrlesmithjr/master | `2020-11-18` |
 | ![Merged](https://img.shields.io/badge/PR_%23122-Merged-8957e5?style=flat-square&logo=github) | **[jarischaefer/docker-librenms](https://github.com/jarischaefer/docker-librenms)** | [`#122`](https://github.com/jarischaefer/docker-librenms/pull/122) | version 1.68 | `2020-10-05` |
 | ![Merged](https://img.shields.io/badge/PR_%2344-Merged-8957e5?style=flat-square&logo=github) | **[mrlesmithjr/ansible-frr](https://github.com/mrlesmithjr/ansible-frr)** | [`#44`](https://github.com/mrlesmithjr/ansible-frr/pull/44) | Make debug option for verbose loggin | `2020-09-25` |
@@ -198,6 +197,8 @@ brew tap nertwork/tap && brew install nertwork/tap/bluepill
 | ![Merged](https://img.shields.io/badge/PR_%233-Merged-8957e5?style=flat-square&logo=github) | **[dreamhost/cumulus-switch](https://github.com/dreamhost/cumulus-switch)** | [`#3`](https://github.com/dreamhost/cumulus-switch/pull/3) | adding in stp for bonds and interfaces | `2015-11-03` |
 | ![Merged](https://img.shields.io/badge/PR_%233-Merged-8957e5?style=flat-square&logo=github) | **[floored1585/quagga-cookbook](https://github.com/floored1585/quagga-cookbook)** | [`#3`](https://github.com/floored1585/quagga-cookbook/pull/3) | adding in multiple instances and fixing vtysh integrated config | `2015-11-03` |
 | ![Merged](https://img.shields.io/badge/PR_%232-Merged-8957e5?style=flat-square&logo=github) | **[dreamhost/cumulus-switch](https://github.com/dreamhost/cumulus-switch)** | [`#2`](https://github.com/dreamhost/cumulus-switch/pull/2) | adding in dhcp-relay and additional options to bridging and bonding -… | `2015-11-02` |
+| ![Merged](https://img.shields.io/badge/PR_%231-Merged-8957e5?style=flat-square&logo=github) | **[dreamhost/cumulus-switch](https://github.com/dreamhost/cumulus-switch)** | [`#1`](https://github.com/dreamhost/cumulus-switch/pull/1) | adding in changes for bonding and clagd | `2015-10-29` |
+| ![Merged](https://img.shields.io/badge/PR_%232-Merged-8957e5?style=flat-square&logo=github) | **[floored1585/quagga-cookbook](https://github.com/floored1585/quagga-cookbook)** | [`#2`](https://github.com/floored1585/quagga-cookbook/pull/2) | removing ospf2.rb | `2015-10-26` |
 
 ---
 
