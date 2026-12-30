@@ -251,6 +251,14 @@ TRACKED_CONTRIBUTIONS: list[dict[str, Any]] = [
         "component": "Anker SOLIX HA Integration (`ha-anker-solix`)",
         "summary": "Guard MQTT `update_callback` against closed event loop during Home Assistant shutdown (closed; superseded by upstream `v3.9.2` fix).",
     },
+    {
+        "category": "smarthome",
+        "repo": "home-assistant/core",
+        "pr": 200709,
+        "issue": 200708,
+        "component": "LetPot Integration (`letpot`)",
+        "summary": "Use explicit `is not None` check in `letpot/sensor.py` so `TemperatureUnit.FAHRENHEIT` (`IntEnum(0)`) is not treated as falsy and misreported as Celsius.",
+    },
 ]
 # END_TRACKED_CONTRIBUTIONS
 
